@@ -1,0 +1,13 @@
+# Temporales
+*.tmp
+*.log
+*.swp
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+# Credenciales
+.env
+*.pem
+*.key
+credentials.json
+secrets*
